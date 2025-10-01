@@ -1,8 +1,8 @@
-# Sanlam Shopping Cart Improvemnt Exercise - Solution Summary
+# Sanlam Shopping Cart Improvement Exercise - Solution Summary
 
 
-# Approach:
-This file contains the approach undertake for this exercise.  Where heading 
+# General Approach:
+This file contains the approach undertaken for this exercise. 
 
 # Objective:
  Improvements that enhance the code's readability, maintainability, efficiency, and correctness whilst

@@ -1,5 +1,5 @@
 """
-Sanlam Shopping Cart Improvemnt Exercise
+Sanlam Shopping Cart Improvement Exercise
 ====================================
 
 This file implement a shopping cart system
@@ -129,14 +129,11 @@ class ShoppingCartService:
             
             # Get or create cart
             cart = self._get_or_create_cart(cart_id)
-            
-            # Add item to cart
+
             cart.add_item(item_name, decimal_price, quantity)
             
-            # Calculate and return total
             total = cart.get_total()
             
-            # print(f"Cart {cart_id} total: {total}")
             return f"Item added. Total: {total}"
             
         except (ValueError, TypeError) as e:
